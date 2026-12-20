@@ -14,7 +14,7 @@ chat_id = os.environ.get('CHAT_ID')
 telegram_token = os.environ.get('TELEGRAM_BOT_TOKEN')
 
 # 👇 USA Channel Name (Updated to Short Form for Safety) 👇
-channel_name = "DSCH®" 
+channel_name = "DSCH" 
 
 print(f"DEBUG: Processing {len(scenes_data)} scenes async...")
 
